@@ -1,0 +1,160 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #080808;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: #151515;
+    border: 1px solid #252525;
+    border-radius: 15px;
+    padding: 45px 40px;
+    box-shadow: 0 0 25px rgba(0, 255, 145, 0.08);
+}
+
+/* FORMULÁRIO */
+.formulario {
+    width: 100%;
+}
+
+.logo {
+    display: block;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 35px;
+}
+
+.logo span {
+    color: #00ff91;
+}
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.formulario > p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+/* CAMPOS */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #eee;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 22px;
+    border: 1px solid #333;
+    border-radius: 7px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #00ff91;
+    box-shadow: 0 0 6px rgba(0, 255, 145, 0.25);
+}
+
+input::placeholder {
+    color: #777;
+}
+
+/* BOTÃO */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 7px;
+    background: #00d477;
+    color: #000;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00ff91;
+    transform: translateY(-2px);
+}
+
+/* LINKS */
+.alternativa {
+    margin-top: 28px;
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.alternativa a,
+.voltar {
+    color: #00ff91;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.alternativa a:hover,
+.voltar:hover {
+    text-decoration: underline;
+}
+
+.voltar {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+/* MENSAGENS DJANGO */
+.mensagem {
+    color: #00ff91 !important;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 500px) {
+    .container {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
